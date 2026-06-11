@@ -1,0 +1,59 @@
+# Koh Tao Scuba Club Thailand
+
+> Premium scuba diving courses in Koh Tao, Thailand. Primary conversion goal: direct WhatsApp bookings.
+
+## Summary
+
+- Business: Koh Tao Scuba Club Thailand
+- Positioning: SSI Diamond Center with beginner-to-professional scuba training
+- Primary booking channel: https://wa.me/+66896091818
+- Audience: international tourists, backpackers, first-time divers, certified divers, and professional-track divers visiting Koh Tao
+- Core promise: clear pricing, SSI-certified instruction, small-group atmosphere, equipment included on key courses, and direct WhatsApp booking
+
+## Key Offers
+
+- Basic Diver: 3,000 THB
+- Open Water Diver: 9,500 THB
+- Advanced Open Water: 9,000 THB
+- Divemaster Training: 45,000 THB
+- ITC Instructor Course: 78,000 THB
+
+## Open Water Facts
+
+- Duration: 3 days
+- Includes: pool session plus 4 ocean dives
+- Includes: equipment
+- Includes: SSI e-certification
+- Experience required: none
+- Price: 9,500 THB
+
+## Fun Dive Package Facts
+
+- 10 dives: 8,000 THB
+- 20 dives: 15,000 THB
+- 30 dives: 22,000 THB
+- 50 dives: 35,000 THB
+- 7-day unlimited buffet package: 21,000 THB
+
+## Specialty Topics Mentioned
+
+- Deep Diving (40m)
+- Enriched Air Nitrox
+- Navigation
+- Night Diving / Limited Visibility
+- Wreck Diving
+- Advanced Wreck Diving
+- Recreational Sidemount
+- Stress & Rescue
+- React Right
+
+## Booking
+
+- WhatsApp: +66 89 609 1818
+- Link: https://wa.me/+66896091818
+
+## Files
+
+- Main landing page: `index.html`
+- Styles: `styles.css`
+- Interaction scripts: `script.js`
